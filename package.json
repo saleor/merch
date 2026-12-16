@@ -47,7 +47,8 @@
     "turbo": "2.5.4"
   },
   "resolutions": {
-    "graphql": "16.10.0"
+    "graphql": "16.10.0",
+    "@saleor/auth-sdk>next": "16.5.2"
   },
   "config": {
     "commitizen": {
