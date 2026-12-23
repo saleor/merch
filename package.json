@@ -48,6 +48,7 @@
   },
   "resolutions": {
     "graphql": "16.10.0",
+    "handlebars": "4.7.10",
     "@saleor/auth-sdk>next": "16.5.2"
   },
   "config": {
